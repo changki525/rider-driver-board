@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-18",
+  "categories": ["전체", "차량관리", "겨울·배터리", "특가"],
+  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "items": [
+    {
+      "id": "bullson-rainok-washer",
+      "emoji": "🧴",
+      "title": "불스원 Rain OK 에탄올 3in1 발수코팅 워셔액, 1.8L, 3개",
+      "price": "10,590원",
+      "badge": "로켓배송",
+      "tag": "차량관리",
+      "url": "https://link.coupang.com/a/jyy5faokto"
+    },
+    {
+      "id": "vendict-aniboost-jumpstarter",
+      "emoji": "🔋",
+      "title": "벤딕트 자동차 점프스타터 보조배터리 애니부스트 12V",
+      "price": "와우쿠폰가 75,170원 (일반 81,440원)",
+      "badge": "",
+      "tag": "겨울·배터리",
+      "url": "https://link.coupang.com/a/jzjfILuOQe"
+    },
+    {
+      "id": "coupang-goldbox",
+      "emoji": "🔥",
+      "title": "쿠팡 골드박스 오늘의 특가",
+      "price": "매일 오전 7시 오픈",
+      "badge": "",
+      "tag": "특가",
+      "url": "https://link.coupang.com/a/jyyEX3nhwO"
+    }
+  ]
+}

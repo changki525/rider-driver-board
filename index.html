@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🚗 오늘의 운전자·라이더 보드 | 주행 날씨 · 필수템 핫딜 · 유류비 계산기</title>
+  <meta name="description" content="운전자·배달 라이더를 위한 오늘의 주행 날씨(세종·서울·대전), 필수템·핫딜, 유류비·배달 실수익 미니 계산기. 매일 오전 6시 자동 업데이트.">
+  <meta name="theme-color" content="#14213d">
+  <meta property="og:title" content="🚗 오늘의 운전자·라이더 보드">
+  <meta property="og:description" content="세종·서울·대전 주행 날씨와 라이더 필수템·핫딜, 유류비 실수익 계산기를 한 번에.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <p class="hero-kicker">SEJONG · SEOUL · DAEJEON</p>
+      <h1 class="hero-title">🚗 오늘의 운전자·라이더 보드</h1>
+      <p class="hero-desc">출발 전 30초, 오늘의 주행 날씨와 라이더 필수템·핫딜을 한 번에.</p>
+      <div class="hero-badges">
+        <span class="badge badge-date" id="date-badge">📅 날짜 불러오는 중…</span>
+        <span class="badge badge-update" id="update-badge">🔄 매일 06:00 KST 자동 업데이트</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" id="condition" aria-labelledby="condition-title">
+      <div class="section-head">
+        <h2 id="condition-title">🌡️ 오늘의 주행·배달 컨디션</h2>
+        <p>세종·서울·대전 현재 기온, 최저·최고, 강수확률과 오늘의 주행 팁</p>
+      </div>
+
+      <div class="summary-banner" id="summary-banner" role="status" aria-live="polite">
+        <div class="summary-icon" aria-hidden="true">🌡️</div>
+        <div class="summary-body">
+          <strong class="summary-headline">오늘의 날씨를 불러오는 중…</strong>
+          <p class="summary-tip">잠시만 기다려 주세요.</p>
+        </div>
+      </div>
+
+      <div class="city-grid" id="city-grid"></div>
+      <p class="data-note" id="weather-note">날씨 데이터: Open-Meteo</p>
+    </section>
+
+    <section class="section" id="deals" aria-labelledby="deals-title">
+      <div class="section-head">
+        <h2 id="deals-title">🛒 오늘의 필수템 &amp; 핫딜 <span class="kicker-chip">쿠팡파트너스</span></h2>
+        <p>운전·배달에 바로 쓰는 검증된 쿠팡파트너스 상품만 모았어요. 가격·재고는 쿠팡에서 확인하세요.</p>
+      </div>
+
+      <div class="filter-bar" id="deal-filters" role="group" aria-label="상품 카테고리 필터"></div>
+      <div class="deal-grid" id="deal-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section" id="calculator" aria-labelledby="calculator-title">
+      <div class="section-head">
+        <h2 id="calculator-title">🧮 유류비·배달 실수익 미니 계산기</h2>
+        <p>오늘의 매출에서 유류비를 뺀 진짜 실수익을 바로 계산하세요. 입력값은 이 기기에만 저장돼요.</p>
+      </div>
+
+      <div class="calc-card">
+        <div class="mode-switch" role="group" aria-label="매출 입력 방식">
+          <button type="button" class="mode-btn is-active" data-mode="unit" aria-pressed="true">건수 × 단가</button>
+          <button type="button" class="mode-btn" data-mode="total" aria-pressed="false">총 매출 직접 입력</button>
+        </div>
+
+        <div class="calc-fields">
+          <label class="field" for="calc-count" data-mode-field="unit">
+            <span class="field-label">배달 건수</span>
+            <span class="field-input">
+              <input id="calc-count" type="number" inputmode="numeric" min="0" step="1" value="20" placeholder="20">
+              <span class="unit">건</span>
+            </span>
+          </label>
+          <label class="field" for="calc-unit-price" data-mode-field="unit">
+            <span class="field-label">건당 단가</span>
+            <span class="field-input">
+              <input id="calc-unit-price" type="number" inputmode="numeric" min="0" step="100" value="3500" placeholder="3500">
+              <span class="unit">원</span>
+            </span>
+          </label>
+          <label class="field" for="calc-revenue" data-mode-field="total" hidden>
+            <span class="field-label">총 매출</span>
+            <span class="field-input">
+              <input id="calc-revenue" type="number" inputmode="numeric" min="0" step="1000" value="70000" placeholder="70000">
+              <span class="unit">원</span>
+            </span>
+          </label>
+          <label class="field" for="calc-distance">
+            <span class="field-label">오늘 주행거리</span>
+            <span class="field-input">
+              <input id="calc-distance" type="number" inputmode="decimal" min="0" step="1" value="60" placeholder="60">
+              <span class="unit">km</span>
+            </span>
+          </label>
+          <label class="field" for="calc-efficiency">
+            <span class="field-label">차량 연비</span>
+            <span class="field-input">
+              <input id="calc-efficiency" type="number" inputmode="decimal" min="0" step="0.1" value="15" placeholder="15">
+              <span class="unit">km/L</span>
+            </span>
+          </label>
+          <label class="field" for="calc-fuel-price">
+            <span class="field-label">오늘 유가</span>
+            <span class="field-input">
+              <input id="calc-fuel-price" type="number" inputmode="numeric" min="0" step="10" value="1650" placeholder="1650">
+              <span class="unit">원/L</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="calc-results" aria-live="polite">
+          <div class="result-main">
+            <span class="result-label">오늘의 실수익</span>
+            <strong class="result-net" id="result-net">0원</strong>
+            <span class="result-sub" id="result-sub">매출에서 유류비를 뺀 금액</span>
+          </div>
+          <dl class="result-breakdown">
+            <div class="result-row">
+              <dt>총 매출</dt>
+              <dd id="result-revenue">-</dd>
+            </div>
+            <div class="result-row">
+              <dt>예상 유류비</dt>
+              <dd id="result-fuel">-</dd>
+            </div>
+            <div class="result-row">
+              <dt>건당 실수익</dt>
+              <dd id="result-per-delivery">-</dd>
+            </div>
+            <div class="result-row">
+              <dt>유류비 비중</dt>
+              <dd id="result-ratio">-</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="calc-foot">
+          <p class="calc-note">계산식: 유류비 = 주행거리 ÷ 연비 × 유가 · 실수익 = 매출 − 유류비 (보험·정비·플랫폼 수수료는 제외)</p>
+          <button type="button" class="reset-btn" id="calc-reset">입력 초기화</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="footer-meta">
+        날씨 데이터 <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> ·
+        매일 06:00 KST 자동 업데이트 ·
+        <a href="https://github.com/changki525/rider-driver-board" target="_blank" rel="noopener">GitHub 저장소</a>
+      </p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="container noscript-note">이 페이지는 JavaScript를 켜야 오늘의 날씨와 핫딜, 계산기가 표시됩니다.</div>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>

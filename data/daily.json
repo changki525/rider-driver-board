@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "date_label": "2026년 12월 18일 (금)",
+  "weekday": "금",
+  "generated_at": "2026-12-18T08:48:46Z",
+  "generated_at_kst": "2026-12-18 17:48 KST",
+  "source": "Open-Meteo",
+  "source_url": "https://open-meteo.com/",
+  "cities": [
+    {
+      "id": "sejong",
+      "name": "세종",
+      "latitude": 36.48,
+      "longitude": 127.25,
+      "current": {
+        "temperature": 1.8,
+        "apparent_temperature": -2.7,
+        "humidity": 61,
+        "precipitation": 0.0,
+        "wind_speed": 11.7,
+        "wind_gusts": 22.0,
+        "weather_code": 1,
+        "weather_text": "대체로 맑음",
+        "weather_icon": "🌤️"
+      },
+      "today": {
+        "temp_min": -1.4,
+        "temp_max": 4.4,
+        "precipitation_probability_max": 0,
+        "precipitation_sum": 0.0,
+        "weather_code": 3,
+        "weather_text": "흐림",
+        "weather_icon": "☁️",
+        "wind_speed_max": 18.5,
+        "wind_gusts_max": 33.1
+      },
+      "rule": "cold",
+      "level": "warn",
+      "headline": "🔋 영하권 배터리·시동 주의",
+      "tip": "최저 -1.4°C·체감 -2.7°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+    },
+    {
+      "id": "seoul",
+      "name": "서울",
+      "latitude": 37.56,
+      "longitude": 126.97,
+      "current": {
+        "temperature": 0.5,
+        "apparent_temperature": -3.7,
+        "humidity": 36,
+        "precipitation": 0.0,
+        "wind_speed": 5.7,
+        "wind_gusts": 19.4,
+        "weather_code": 0,
+        "weather_text": "맑음",
+        "weather_icon": "☀️"
+      },
+      "today": {
+        "temp_min": -2.8,
+        "temp_max": 3.5,
+        "precipitation_probability_max": 0,
+        "precipitation_sum": 0.0,
+        "weather_code": 2,
+        "weather_text": "구름 조금",
+        "weather_icon": "⛅",
+        "wind_speed_max": 9.4,
+        "wind_gusts_max": 37.4
+      },
+      "rule": "cold",
+      "level": "warn",
+      "headline": "🔋 영하권 배터리·시동 주의",
+      "tip": "최저 -2.8°C·체감 -3.7°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+    },
+    {
+      "id": "daejeon",
+      "name": "대전",
+      "latitude": 36.35,
+      "longitude": 127.38,
+      "current": {
+        "temperature": 1.7,
+        "apparent_temperature": -2.4,
+        "humidity": 59,
+        "precipitation": 0.0,
+        "wind_speed": 8.7,
+        "wind_gusts": 21.2,
+        "weather_code": 1,
+        "weather_text": "대체로 맑음",
+        "weather_icon": "🌤️"
+      },
+      "today": {
+        "temp_min": -1.6,
+        "temp_max": 4.6,
+        "precipitation_probability_max": 0,
+        "precipitation_sum": 0.0,
+        "weather_code": 3,
+        "weather_text": "흐림",
+        "weather_icon": "☁️",
+        "wind_speed_max": 17.0,
+        "wind_gusts_max": 32.0
+      },
+      "rule": "cold",
+      "level": "warn",
+      "headline": "🔋 영하권 배터리·시동 주의",
+      "tip": "최저 -1.6°C·체감 -2.4°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+    }
+  ],
+  "summary": {
+    "rule": "cold",
+    "level": "warn",
+    "headline": "🔋 세종·서울·대전, 영하권 배터리·시동 주의",
+    "tip": "아침 최저기온이 0°C 아래까지 내려가요. 밤새 세워둔 차는 시동 전 실내등·히터를 끄고, 전동 스쿠터 배터리는 실내에 보관하세요.",
+    "cities": [
+      "세종",
+      "서울",
+      "대전"
+    ]
+  }
+}
