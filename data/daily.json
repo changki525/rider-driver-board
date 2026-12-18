@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "date_label": "2026년 12월 18일 (금)",
-  "weekday": "금",
-  "generated_at": "2026-12-18T08:53:30Z",
-  "generated_at_kst": "2026-12-18 17:53 KST",
+  "date": "2026-12-19",
+  "date_label": "2026년 12월 19일 (토)",
+  "weekday": "토",
+  "generated_at": "2026-12-18T23:59:14Z",
+  "generated_at_kst": "2026-12-19 08:59 KST",
   "source": "Open-Meteo",
   "source_url": "https://open-meteo.com/",
   "cities": [
@@ -13,31 +13,31 @@
       "latitude": 36.48,
       "longitude": 127.25,
       "current": {
-        "temperature": 1.8,
-        "apparent_temperature": -2.7,
-        "humidity": 61,
+        "temperature": -3.3,
+        "apparent_temperature": -8.0,
+        "humidity": 46,
         "precipitation": 0.0,
-        "wind_speed": 11.7,
-        "wind_gusts": 22.0,
-        "weather_code": 1,
-        "weather_text": "대체로 맑음",
-        "weather_icon": "🌤️"
+        "wind_speed": 8.4,
+        "wind_gusts": 15.8,
+        "weather_code": 0,
+        "weather_text": "맑음",
+        "weather_icon": "☀️"
       },
       "today": {
-        "temp_min": -1.4,
-        "temp_max": 4.4,
+        "temp_min": -3.9,
+        "temp_max": 2.3,
         "precipitation_probability_max": 0,
         "precipitation_sum": 0.0,
-        "weather_code": 3,
-        "weather_text": "흐림",
-        "weather_icon": "☁️",
-        "wind_speed_max": 18.5,
-        "wind_gusts_max": 33.1
+        "weather_code": 2,
+        "weather_text": "구름 조금",
+        "weather_icon": "⛅",
+        "wind_speed_max": 18.4,
+        "wind_gusts_max": 33.5
       },
       "rule": "cold",
       "level": "warn",
       "headline": "🔋 영하권 배터리·시동 주의",
-      "tip": "최저 -1.4°C · 체감 -2.7°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+      "tip": "최저 -3.9°C · 체감 -8.0°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
     },
     {
       "id": "seoul",
@@ -45,31 +45,31 @@
       "latitude": 37.56,
       "longitude": 126.97,
       "current": {
-        "temperature": 0.5,
-        "apparent_temperature": -3.7,
-        "humidity": 36,
+        "temperature": -4.8,
+        "apparent_temperature": -9.4,
+        "humidity": 33,
         "precipitation": 0.0,
-        "wind_speed": 5.7,
-        "wind_gusts": 19.4,
+        "wind_speed": 5.9,
+        "wind_gusts": 16.6,
         "weather_code": 0,
         "weather_text": "맑음",
         "weather_icon": "☀️"
       },
       "today": {
-        "temp_min": -2.8,
-        "temp_max": 3.5,
+        "temp_min": -5.0,
+        "temp_max": 0.8,
         "precipitation_probability_max": 0,
         "precipitation_sum": 0.0,
-        "weather_code": 2,
-        "weather_text": "구름 조금",
-        "weather_icon": "⛅",
-        "wind_speed_max": 9.4,
-        "wind_gusts_max": 37.4
+        "weather_code": 3,
+        "weather_text": "흐림",
+        "weather_icon": "☁️",
+        "wind_speed_max": 8.9,
+        "wind_gusts_max": 33.1
       },
-      "rule": "cold",
-      "level": "warn",
-      "headline": "🔋 영하권 배터리·시동 주의",
-      "tip": "최저 -2.8°C · 체감 -3.7°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+      "rule": "ice",
+      "level": "danger",
+      "headline": "❄️ 빙판길·블랙아이스 주의",
+      "tip": "최저 -5.0°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
     },
     {
       "id": "daejeon",
@@ -77,40 +77,39 @@
       "latitude": 36.35,
       "longitude": 127.38,
       "current": {
-        "temperature": 1.7,
-        "apparent_temperature": -2.4,
-        "humidity": 59,
+        "temperature": -4.6,
+        "apparent_temperature": -8.6,
+        "humidity": 51,
         "precipitation": 0.0,
-        "wind_speed": 8.7,
-        "wind_gusts": 21.2,
+        "wind_speed": 3.4,
+        "wind_gusts": 14.0,
         "weather_code": 1,
         "weather_text": "대체로 맑음",
         "weather_icon": "🌤️"
       },
       "today": {
-        "temp_min": -1.6,
-        "temp_max": 4.6,
+        "temp_min": -5.6,
+        "temp_max": 2.3,
         "precipitation_probability_max": 0,
         "precipitation_sum": 0.0,
         "weather_code": 3,
         "weather_text": "흐림",
         "weather_icon": "☁️",
-        "wind_speed_max": 17.0,
-        "wind_gusts_max": 32.0
+        "wind_speed_max": 16.4,
+        "wind_gusts_max": 32.8
       },
-      "rule": "cold",
-      "level": "warn",
-      "headline": "🔋 영하권 배터리·시동 주의",
-      "tip": "최저 -1.6°C · 체감 -2.4°C. 출발 전 실내등·히터를 끄고 시동을 걸고, 오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
+      "rule": "ice",
+      "level": "danger",
+      "headline": "❄️ 빙판길·블랙아이스 주의",
+      "tip": "최저 -5.6°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
     }
   ],
   "summary": {
-    "rule": "cold",
-    "level": "warn",
-    "headline": "🔋 세종·서울·대전, 영하권 배터리·시동 주의",
-    "tip": "아침 최저기온이 0°C 아래까지 내려가요. 밤새 세워둔 차는 시동 전 실내등·히터를 끄고, 전동 스쿠터 배터리는 실내에 보관하세요.",
+    "rule": "ice",
+    "level": "danger",
+    "headline": "❄️ 서울·대전, 빙판길·블랙아이스 주의",
+    "tip": "아침 노면이 얼 수 있어요. 출발 전 유리 성에 제거, 감속·안전거리 2배, 이륜 라이더는 코너에서 더 천천히.",
     "cities": [
-      "세종",
       "서울",
       "대전"
     ]
