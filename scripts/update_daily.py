@@ -248,14 +248,14 @@ def evaluate_city(current: dict, today: dict) -> dict:
         rule = "rain"
         headline = "🌧️ 비길 미끄럼·시야 주의"
         tip = (
-            f"강수확률 {pop}%·예상 강수 {psum:.1f}mm. 와이퍼·워셔액을 점검하고 제동거리가 "
+            f"강수확률 {pop}% · 예상 강수 {psum:.1f}mm. 와이퍼·워셔액을 점검하고 제동거리가 "
             "1.5배 길어지니 평소보다 천천히. 배달 음식 방수 가방을 챙기세요."
         )
     elif cold:
         rule = "cold"
         headline = "🔋 영하권 배터리·시동 주의" if tmin <= 0.0 else "🔋 냉기 배터리·시동 주의"
         tip = (
-            f"최저 {tmin:.1f}°C·체감 {cur_feels:.1f}°C. 출발 전 실내등·히터를 끄고 시동을 걸고, "
+            f"최저 {tmin:.1f}°C · 체감 {cur_feels:.1f}°C. 출발 전 실내등·히터를 끄고 시동을 걸고, "
             "오래된 배터리는 점검하세요. 전동 스쿠터·전기차는 주차 중 배터리 소모가 커요."
         )
     elif hot:
