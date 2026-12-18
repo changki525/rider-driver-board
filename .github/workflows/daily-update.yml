@@ -1,0 +1,42 @@
+name: Daily weather update
+
+on:
+  schedule:
+    # 21:00 UTC = 다음 날 06:00 KST
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update-daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch weather and write data/daily.json
+        run: python scripts/update_daily.py
+
+      - name: Commit and push if data/daily.json changed
+        run: |
+          if git diff --quiet -- data/daily.json; then
+            echo "data/daily.json has no changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily.json
+          git commit -m "chore: update daily weather $(date -u +%Y-%m-%d)"
+          git push origin HEAD:main
