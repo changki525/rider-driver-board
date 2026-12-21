@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-20",
-  "date_label": "2026년 12월 20일 (일)",
-  "weekday": "일",
-  "generated_at": "2026-12-19T23:38:22Z",
-  "generated_at_kst": "2026-12-20 08:38 KST",
+  "date": "2026-12-21",
+  "date_label": "2026년 12월 21일 (월)",
+  "weekday": "월",
+  "generated_at": "2026-12-21T00:00:46Z",
+  "generated_at_kst": "2026-12-21 09:00 KST",
   "source": "Open-Meteo",
   "source_url": "https://open-meteo.com/",
   "cities": [
@@ -13,31 +13,31 @@
       "latitude": 36.48,
       "longitude": 127.25,
       "current": {
-        "temperature": -4.7,
-        "apparent_temperature": -9.8,
-        "humidity": 41,
+        "temperature": -3.6,
+        "apparent_temperature": -7.4,
+        "humidity": 58,
         "precipitation": 0.0,
-        "wind_speed": 10.1,
-        "wind_gusts": 16.6,
+        "wind_speed": 3.4,
+        "wind_gusts": 9.0,
         "weather_code": 1,
         "weather_text": "대체로 맑음",
         "weather_icon": "🌤️"
       },
       "today": {
-        "temp_min": -4.8,
-        "temp_max": 2.8,
+        "temp_min": -5.1,
+        "temp_max": 4.1,
         "precipitation_probability_max": 0,
         "precipitation_sum": 0.0,
-        "weather_code": 3,
-        "weather_text": "흐림",
-        "weather_icon": "☁️",
-        "wind_speed_max": 17.0,
-        "wind_gusts_max": 27.7
+        "weather_code": 2,
+        "weather_text": "구름 조금",
+        "weather_icon": "⛅",
+        "wind_speed_max": 10.3,
+        "wind_gusts_max": 26.6
       },
       "rule": "ice",
       "level": "danger",
       "headline": "❄️ 빙판길·블랙아이스 주의",
-      "tip": "최저 -4.8°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
+      "tip": "최저 -5.1°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
     },
     {
       "id": "seoul",
@@ -45,31 +45,31 @@
       "latitude": 37.56,
       "longitude": 126.97,
       "current": {
-        "temperature": -6.4,
-        "apparent_temperature": -10.7,
-        "humidity": 33,
+        "temperature": -4.0,
+        "apparent_temperature": -7.7,
+        "humidity": 43,
         "precipitation": 0.0,
-        "wind_speed": 3.3,
-        "wind_gusts": 13.3,
-        "weather_code": 0,
-        "weather_text": "맑음",
-        "weather_icon": "☀️"
+        "wind_speed": 0.8,
+        "wind_gusts": 9.4,
+        "weather_code": 1,
+        "weather_text": "대체로 맑음",
+        "weather_icon": "🌤️"
       },
       "today": {
-        "temp_min": -6.5,
-        "temp_max": 2.4,
-        "precipitation_probability_max": 0,
+        "temp_min": -5.1,
+        "temp_max": 3.4,
+        "precipitation_probability_max": 4,
         "precipitation_sum": 0.0,
         "weather_code": 3,
         "weather_text": "흐림",
         "weather_icon": "☁️",
-        "wind_speed_max": 7.0,
-        "wind_gusts_max": 23.8
+        "wind_speed_max": 5.9,
+        "wind_gusts_max": 26.3
       },
       "rule": "ice",
       "level": "danger",
       "headline": "❄️ 빙판길·블랙아이스 주의",
-      "tip": "최저 -6.5°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
+      "tip": "최저 -5.1°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
     },
     {
       "id": "daejeon",
@@ -77,31 +77,31 @@
       "latitude": 36.35,
       "longitude": 127.38,
       "current": {
-        "temperature": -5.3,
-        "apparent_temperature": -9.9,
-        "humidity": 44,
+        "temperature": -5.1,
+        "apparent_temperature": -9.1,
+        "humidity": 63,
         "precipitation": 0.0,
-        "wind_speed": 6.5,
-        "wind_gusts": 15.8,
-        "weather_code": 2,
-        "weather_text": "구름 조금",
-        "weather_icon": "⛅"
+        "wind_speed": 5.1,
+        "wind_gusts": 9.0,
+        "weather_code": 0,
+        "weather_text": "맑음",
+        "weather_icon": "☀️"
       },
       "today": {
-        "temp_min": -5.5,
-        "temp_max": 2.6,
-        "precipitation_probability_max": 2,
+        "temp_min": -6.9,
+        "temp_max": 4.6,
+        "precipitation_probability_max": 0,
         "precipitation_sum": 0.0,
-        "weather_code": 3,
-        "weather_text": "흐림",
-        "weather_icon": "☁️",
-        "wind_speed_max": 12.4,
-        "wind_gusts_max": 26.6
+        "weather_code": 1,
+        "weather_text": "대체로 맑음",
+        "weather_icon": "🌤️",
+        "wind_speed_max": 8.1,
+        "wind_gusts_max": 24.1
       },
       "rule": "ice",
       "level": "danger",
       "headline": "❄️ 빙판길·블랙아이스 주의",
-      "tip": "최저 -5.5°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
+      "tip": "최저 -6.9°C로 노면이 얼 수 있어요. 출발 전 유리 성에를 완전히 제거하고 감속·안전거리 2배를 지키세요. 이륜 라이더는 교량·터널 입구·코너에서 특히 천천히."
     }
   ],
   "summary": {
